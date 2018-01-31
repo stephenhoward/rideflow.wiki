@@ -1,0 +1,1 @@
+![image of choices made for which technology stack to use for RideFlow](https://github.com/stephenhoward/rideflow/blob/master/docs/tech_stack.png?raw=true)
